@@ -1,0 +1,102 @@
+# Software Development Practice Portfolio
+
+This repository is a teacher-reference implementation for the three-module
+portfolio brief. It demonstrates progressive C# practice across language
+fundamentals, object-oriented design, generic collections, data structures,
+testing, and basic complexity reasoning.
+
+> This is not a student submission. See [TEACHER_REFERENCE.md](TEACHER_REFERENCE.md)
+> for the AI-use scope and the limitations of a generated reference repository.
+
+## Student information
+
+- **Student:** Reference implementation
+- **Student ID:** Not applicable
+- **Course:** Software Development Practice
+- **Assessment:** Assessment 1: Portfolio
+
+The placeholders above are intentional. A student would replace them with their
+own details only after independently producing their portfolio.
+
+## Repository structure
+
+```text
+SoftwareDevelopmentPortfolio.sln
+src/
+  Module01.Foundations/       C# syntax, arrays, validation and algorithms
+  Module02.ObjectOriented/    OOP, interfaces, inheritance and collections
+  Module03.DataStructures/    Stack, queue, heap, tree and graph examples
+  Portfolio.ConsoleApp/       Integrated demonstration
+tests/
+  Portfolio.Tests/            xUnit tests for all modules
+docs/
+  Module01_Notes.md
+  Module02_Notes.md
+  Module03_Notes.md
+  CodeQuality.md
+```
+
+## Module overview
+
+### Module 1: C# foundations
+
+- Array statistics with median calculation.
+- In-place array reversal.
+- Grade calculation and boundary validation.
+- Explicit handling of empty input and invalid scores.
+
+### Module 2: Object-oriented design
+
+- Interface-based shape hierarchy.
+- Abstract base class with shared validation.
+- Polymorphic collection operations.
+- Library catalogue using a `Dictionary<string, Book>`.
+
+### Module 3: Data structures and algorithms
+
+- Resizable generic stack implemented with an array.
+- Generic circular queue.
+- Generic binary min-heap.
+- Binary search tree with in-order traversal.
+- Directed graph with breadth-first search.
+
+## Learning progression
+
+1. Start with deterministic functions and arrays in Module 1.
+2. Introduce contracts, polymorphism and library collections in Module 2.
+3. Implement core data structures in Module 3 and reason about their expected
+   operation costs.
+4. Integrate all modules through the console application and executable tests.
+
+## Build and run
+
+Requirements:
+
+- .NET SDK 7.0 or later
+- A terminal in the repository root
+
+```powershell
+dotnet restore
+dotnet build --no-restore
+dotnet test --no-build
+dotnet run --project src/Portfolio.ConsoleApp
+```
+
+Expected result: all tests pass and the console application prints a short
+demonstration for each module.
+
+## Design choices
+
+- Modules are separate projects so each week's work has a clear boundary.
+- Public APIs use interfaces and generic types where they improve reuse.
+- Invalid input is rejected close to the point of entry with descriptive
+  exceptions or `Try...` methods.
+- Tests cover normal behaviour, edge cases and simple integration.
+- The implementation uses only the .NET base class library and xUnit.
+
+## Git practice
+
+A real portfolio should be built incrementally. This reference repository does
+not simulate a week-by-week commit history. For teaching use, create a separate
+remote repository and commit genuine changes as the material is developed.
+
